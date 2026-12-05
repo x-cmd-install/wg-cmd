@@ -14,15 +14,15 @@ x install wg-cmd
 
 ## Code insight
 
-Total: **4,253** lines of code across **63** files in the top 5 languages.
+Total: **4,343** lines of code across **63** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,185 | 136 | 800 | 48 |
+| Go | 4,275 | 152 | 817 | 48 |
 | Toml | 35 | 44 | 0 | 11 |
 | Makefile | 27 | 0 | 13 | 1 |
 | Sh | 6 | 0 | 0 | 1 |
-| Markdown | 0 | 140 | 72 | 2 |
+| Markdown | 0 | 147 | 73 | 2 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **4,253** lines of code across **63** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.10` (2026-07-07)
-- **Last commit**: 2026-07-07
+- **Latest**: `v0.1.11` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 3
 
 ## Popularity
@@ -41,26 +41,26 @@ Total: **4,253** lines of code across **63** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 3 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 86
+- **Releases**: 12 · **Merged PRs**: 3 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 89
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 3 | 2 | 0 | 0 | 0 | 18 |
-| 360d | 2025-12-09 | 4 | 2 | 1 | 0 | 0 | 24 |
-| last720d | 2024-12-14 | 4 | 2 | 1 | 0 | 0 | 24 |
+| 30d | 2026-11-05 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-08 | 4 | 2 | 0 | 0 | 0 | 21 |
+| 360d | 2025-12-10 | 5 | 2 | 1 | 0 | 0 | 27 |
+| last720d | 2024-12-15 | 5 | 2 | 1 | 0 | 0 | 27 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA256SUMS](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.10/SHA256SUMS) | 170 B | `other` |
-| [wg-cmd-linux-amd64](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.10/wg-cmd-linux-amd64) | 10.7 MiB | `native/linux/x64` |
-| [wg-cmd-linux-arm64](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.10/wg-cmd-linux-arm64) | 10.0 MiB | `native/linux/arm64` |
+| [SHA256SUMS](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.11/SHA256SUMS) | 170 B | `other` |
+| [wg-cmd-linux-amd64](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.11/wg-cmd-linux-amd64) | 11.0 MiB | `native/linux/x64` |
+| [wg-cmd-linux-arm64](https://github.com/AndrianBdn/wg-cmd/releases/download/v0.1.11/wg-cmd-linux-arm64) | 10.3 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for wg-cmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:20:08Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:16:07Z._

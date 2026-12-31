@@ -47,12 +47,12 @@ Total: **4,343** lines of code across **63** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-10-01 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-07-03 | 2 | 0 | 0 | 0 | 0 | 5 |
-| 360d | 2026-01-04 | 5 | 2 | 0 | 0 | 0 | 27 |
-| last720d | 2025-01-09 | 5 | 2 | 0 | 0 | 0 | 27 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-07-04 | 2 | 0 | 0 | 0 | 0 | 5 |
+| 360d | 2026-01-05 | 5 | 2 | 0 | 0 | 0 | 27 |
+| last720d | 2025-01-10 | 5 | 2 | 0 | 0 | 0 | 27 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for wg-cmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:08Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:01:03Z._
